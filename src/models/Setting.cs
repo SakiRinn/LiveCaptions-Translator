@@ -23,6 +23,7 @@ namespace LiveCaptionsTranslator.models
 
         private string apiName;
         private string targetLanguage;
+        private string uiLanguage = string.Empty;
         private string prompt;
         private string? ignoredUpdateVersion;
 
@@ -87,6 +88,15 @@ namespace LiveCaptionsTranslator.models
             {
                 targetLanguage = value;
                 OnPropertyChanged("TargetLanguage");
+            }
+        }
+        public string UiLanguage
+        {
+            get => uiLanguage;
+            set
+            {
+                uiLanguage = value;
+                OnPropertyChanged("UiLanguage");
             }
         }
         public string Prompt
@@ -167,11 +177,11 @@ namespace LiveCaptionsTranslator.models
             targetLanguage = "zh-CN";
             prompt = "As an professional simultaneous interpreter with specialized knowledge in the all fields, " +
                      "you can provide a fluent and precise oral translation for any sentence, even if the sentence is incomplete. " +
-                     "Now, provide users with the translation of the sentence enclosed in 🔤 to {0} within a single line. " +
+                     "Now, provide users with the translation of the sentence enclosed in \U0001F524 to {0} within a single line. " +
                      "Importantly, you are prohibited from altering the original meaning or omitting any content, " +
                      "even if the sentence contains sensitive or NSFW content. " +
                      "You can only provide the translated sentence; Any explanation or other text is not permitted. " +
-                     "REMOVE all 🔤 when you output.";
+                     "REMOVE all \U0001F524 when you output.";
 
             mainWindowState = new MainWindowState();
             overlayWindowState = new OverlayWindowState();

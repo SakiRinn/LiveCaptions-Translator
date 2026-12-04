@@ -4,9 +4,11 @@
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:local="clr-namespace:LiveCaptionsTranslator"
+    xmlns:loc="clr-namespace:LiveCaptionsTranslator.Localization"
+    xmlns:i18n="clr-namespace:System.Windows;assembly=Antelcat.I18N.WPF"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
-    Title="API Setting"
+    Title="{i18n:I18N {x:Static loc:LangKeys.APISetting}}"
     Width="950"
     Height="500"
     ui:Design.Background="{DynamicResource ApplicationBackgroundBrush}"
@@ -28,7 +30,7 @@
             Height="27"
             ShowMaximize="False">
             <ui:TitleBar.Header>
-                <ui:TextBlock Padding="15,0,0,0" VerticalAlignment="Center">API Setting</ui:TextBlock>
+                <ui:TextBlock Padding="15,0,0,0" VerticalAlignment="Center" Text="{i18n:I18N {x:Static loc:LangKeys.APISetting}}" />
             </ui:TitleBar.Header>
         </ui:TitleBar>
 
@@ -51,7 +53,7 @@
                             Tag="Prompt">
                             <StackPanel Orientation="Horizontal">
                                 <ui:SymbolIcon Margin="0,0,10,0" Symbol="DocumentCatchUp16" />
-                                <ui:TextBlock VerticalAlignment="Center" Text="Prompt" />
+                                <ui:TextBlock VerticalAlignment="Center" Text="{i18n:I18N {x:Static loc:LangKeys.Prompt}}" />
                             </StackPanel>
                         </ui:Button>
 
@@ -197,7 +199,7 @@
                             Margin="0,0,0,10"
                             FontSize="28"
                             FontWeight="Heavy"
-                            Text="API Setting" />
+                            Text="{i18n:I18N {x:Static loc:LangKeys.APISetting}}" />
 
                         <StackPanel x:Name="AllSettings" Margin="5">
                             <StackPanel x:Name="PromptSection" Margin="20">
@@ -205,14 +207,14 @@
                                     Margin="10"
                                     FontSize="20"
                                     FontWeight="Medium"
-                                    Text="Prompt" />
+                                    Text="{i18n:I18N {x:Static loc:LangKeys.Prompt}}" />
                                 <ui:Card Padding="15">
                                     <StackPanel Margin="15,0,15,0" Orientation="Vertical">
                                         <ui:TextBlock Margin="2.5,0,0,5" TextWrapping="Wrap">
-                                            <Run FontWeight="Bold" Text="Note 1:" />
-                                            <Run Text="The {0} in the prompt indicates the target language, so make sure your prompt includes {0}." />
-                                            <Run FontWeight="Bold" Text="&#x0A;Note 2:" />
-                                            <Run Text="The source text is enclosed with 🔤." />
+                                            <Run FontWeight="Bold" Text="{i18n:I18N {x:Static loc:LangKeys.Note1}}" />
+                                            <Run Text="{i18n:I18N {x:Static loc:LangKeys.PromptNote1Hint}}" />
+                                            <Run FontWeight="Bold" Text="{i18n:I18N {x:Static loc:LangKeys.Note2}}" />
+                                            <Run Text="{i18n:I18N {x:Static loc:LangKeys.PromptNote2Hint}}" />
                                         </ui:TextBlock>
                                         <ui:TextBox
                                             x:Name="PromptTextBox"
@@ -238,7 +240,7 @@
                                                     Margin="0,0,10,0"
                                                     VerticalAlignment="Center"
                                                     FontWeight="Bold"
-                                                    Text="Current Config: " />
+                                                    Text="{i18n:I18N {x:Static loc:LangKeys.CurrentConfig}}" />
                                                 <ui:Button
                                                     Margin="0,0,10,0"
                                                     Padding="8,4,8,4"
@@ -260,17 +262,17 @@
                                                 <ui:Button
                                                     Margin="0,0,10,0"
                                                     Click="NewButton_Click"
-                                                    Content="New"
+                                                    Content="{i18n:I18N {x:Static loc:LangKeys.New}}"
                                                     Tag="Ollama" />
                                                 <ui:Button
                                                     Margin="0,0,-10,0"
                                                     Click="DeleteButton_Click"
-                                                    Content="Delete"
+                                                    Content="{i18n:I18N {x:Static loc:LangKeys.Delete}}"
                                                     Tag="Ollama" />
                                                 <ui:Flyout x:Name="OllamaDeleteFlyout">
                                                     <TextBlock
                                                         Width="120"
-                                                        Text="You must keep at least one config."
+                                                        Text="{i18n:I18N {x:Static loc:LangKeys.YouMustKeepAtLeastOneConfig}}"
                                                         TextWrapping="Wrap" />
                                                 </ui:Flyout>
                                             </StackPanel>
@@ -291,7 +293,7 @@
                                                 Grid.Column="0"
                                                 Margin="15,0,0,0"
                                                 Orientation="Vertical">
-                                                <ui:TextBlock Margin="2.5,0,0,5" Text="Model Name" />
+                                                <ui:TextBlock Margin="2.5,0,0,5" Text="{i18n:I18N {x:Static loc:LangKeys.ModelName}}" />
                                                 <ui:TextBox
                                                     Width="130"
                                                     Height="30"
@@ -304,7 +306,7 @@
                                                 Grid.Column="0"
                                                 Margin="15,10,0,0"
                                                 Orientation="Vertical">
-                                                <ui:TextBlock Margin="2.5,0,0,5" Text="Temperature" />
+                                                <ui:TextBlock Margin="2.5,0,0,5" Text="{i18n:I18N {x:Static loc:LangKeys.Temperature}}" />
                                                 <ui:NumberBox
                                                     Width="130"
                                                     Height="30"
@@ -323,12 +325,12 @@
                                                 Margin="15,0,0,0"
                                                 Orientation="Vertical">
                                                 <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
-                                                    <ui:TextBlock Margin="2.5,0,0,5" Text="API Url" />
+                                                    <ui:TextBlock Margin="2.5,0,0,5" Text="{i18n:I18N {x:Static loc:LangKeys.APIUrl}}" />
                                                     <ui:Flyout x:Name="OllamaAPIUrlInfoFlyout">
                                                         <ui:TextBlock Width="170" TextWrapping="Wrap">
-                                                            <Run Text="No need to explicitly add" />
+                                                            <Run Text="{i18n:I18N {x:Static loc:LangKeys.SuffixHint}}" />
                                                             <Run FontWeight="Bold" Text="`api/chat`" />
-                                                            <Run Text="suffix." />
+                                                            <Run Text="{i18n:I18N {x:Static loc:LangKeys.SuffixHint2}}" />
                                                         </ui:TextBlock>
                                                     </ui:Flyout>
                                                     <Button
@@ -370,7 +372,7 @@
                                                     Margin="0,0,10,0"
                                                     VerticalAlignment="Center"
                                                     FontWeight="Bold"
-                                                    Text="Current Config: " />
+                                                    Text="{i18n:I18N {x:Static loc:LangKeys.CurrentConfig}}" />
                                                 <ui:Button
                                                     Margin="0,0,10,0"
                                                     Padding="8,4,8,4"
@@ -392,17 +394,17 @@
                                                 <ui:Button
                                                     Margin="0,0,10,0"
                                                     Click="NewButton_Click"
-                                                    Content="New"
+                                                    Content="{i18n:I18N {x:Static loc:LangKeys.New}}"
                                                     Tag="LMStudio" />
                                                 <ui:Button
                                                     Margin="0,0,-10,0"
                                                     Click="DeleteButton_Click"
-                                                    Content="Delete"
+                                                    Content="{i18n:I18N {x:Static loc:LangKeys.Delete}}"
                                                     Tag="LMStudio" />
                                                 <ui:Flyout x:Name="LMStudioDeleteFlyout">
                                                     <TextBlock
                                                         Width="120"
-                                                        Text="You must keep at least one config."
+                                                        Text="{i18n:I18N {x:Static loc:LangKeys.YouMustKeepAtLeastOneConfig}}"
                                                         TextWrapping="Wrap" />
                                                 </ui:Flyout>
                                             </StackPanel>
@@ -425,7 +427,7 @@
                                                 Grid.ColumnSpan="2"
                                                 Margin="15,0,0,0"
                                                 Orientation="Vertical">
-                                                <ui:TextBlock Margin="2.5,0,0,5" Text="Model Name" />
+                                                <ui:TextBlock Margin="2.5,0,0,5" Text="{i18n:I18N {x:Static loc:LangKeys.ModelName}}" />
                                                 <StackPanel Orientation="Horizontal">
                                                     <ComboBox
                                                         x:Name="LMStudioModelComboBox"
@@ -442,7 +444,7 @@
                                                         x:Name="LMStudioLoadModelsButton"
                                                         Margin="10,0,0,0"
                                                         Padding="8,4,8,4"
-                                                        Content="Load Models"
+                                                        Content="{i18n:I18N {x:Static loc:LangKeys.LoadModels}}"
                                                         Click="LoadModelsButton_Click"
                                                         Tag="LMStudio" />
                                                 </StackPanel>
@@ -454,7 +456,7 @@
                                                 Grid.Column="0"
                                                 Margin="15,10,0,0"
                                                 Orientation="Vertical">
-                                                <ui:TextBlock Margin="2.5,0,0,5" Text="Temperature" />
+                                                <ui:TextBlock Margin="2.5,0,0,5" Text="{i18n:I18N {x:Static loc:LangKeys.Temperature}}" />
                                                 <ui:NumberBox
                                                     Width="130"
                                                     Height="30"
@@ -475,12 +477,12 @@
                                                 Margin="15,10,0,0"
                                                 Orientation="Vertical">
                                                 <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
-                                                    <ui:TextBlock Margin="2.5,0,0,5" Text="API Url (Base)" />
+                                                    <ui:TextBlock Margin="2.5,0,0,5" Text="{i18n:I18N {x:Static loc:LangKeys.APIUrlBase}}" />
                                                     <ui:Flyout x:Name="LMStudioAPIUrlInfoFlyout">
                                                         <ui:TextBlock Width="250" TextWrapping="Wrap">
-                                                            <Run Text="Base URL ending with" />
+                                                            <Run Text="{i18n:I18N {x:Static loc:LangKeys.BaseUrlHint}}" />
                                                             <Run FontWeight="Bold" Text="`api/v1`" />
-                                                            <Run Text=". Chat endpoint and models are appended automatically." />
+                                                            <Run Text="{i18n:I18N {x:Static loc:LangKeys.BaseUrlHint2}}" />
                                                         </ui:TextBlock>
                                                     </ui:Flyout>
                                                     <Button
@@ -523,7 +525,7 @@
                                                     Margin="0,0,10,0"
                                                     VerticalAlignment="Center"
                                                     FontWeight="Bold"
-                                                    Text="Current Config: " />
+                                                    Text="{i18n:I18N {x:Static loc:LangKeys.CurrentConfig}}" />
                                                 <ui:Button
                                                     Margin="0,0,10,0"
                                                     Padding="8,4,8,4"
@@ -545,17 +547,17 @@
                                                 <ui:Button
                                                     Margin="0,0,10,0"
                                                     Click="NewButton_Click"
-                                                    Content="New"
+                                                    Content="{i18n:I18N {x:Static loc:LangKeys.New}}"
                                                     Tag="OpenAI" />
                                                 <ui:Button
                                                     Margin="0,0,-10,0"
                                                     Click="DeleteButton_Click"
-                                                    Content="Delete"
+                                                    Content="{i18n:I18N {x:Static loc:LangKeys.Delete}}"
                                                     Tag="OpenAI" />
                                                 <ui:Flyout x:Name="OpenAIDeleteFlyout">
                                                     <TextBlock
                                                         Width="120"
-                                                        Text="You must keep at least one config."
+                                                        Text="{i18n:I18N {x:Static loc:LangKeys.YouMustKeepAtLeastOneConfig}}"
                                                         TextWrapping="Wrap" />
                                                 </ui:Flyout>
                                             </StackPanel>
@@ -576,7 +578,7 @@
                                                 Grid.Column="0"
                                                 Margin="15,0,0,0"
                                                 Orientation="Vertical">
-                                                <ui:TextBlock Margin="2.5,0,0,5" Text="Model Name" />
+                                                <ui:TextBlock Margin="2.5,0,0,5" Text="{i18n:I18N {x:Static loc:LangKeys.ModelName}}" />
                                                 <ui:TextBox
                                                     Width="130"
                                                     Height="30"
@@ -589,7 +591,7 @@
                                                 Grid.Column="0"
                                                 Margin="15,10,0,0"
                                                 Orientation="Vertical">
-                                                <ui:TextBlock Margin="2.5,0,0,5" Text="Temperature" />
+                                                <ui:TextBlock Margin="2.5,0,0,5" Text="{i18n:I18N {x:Static loc:LangKeys.Temperature}}" />
                                                 <ui:NumberBox
                                                     Width="130"
                                                     Height="30"
@@ -608,14 +610,14 @@
                                                 Margin="15,0,0,0"
                                                 Orientation="Vertical">
                                                 <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
-                                                    <ui:TextBlock Margin="2.5,0,0,5" Text="API Url" />
+                                                    <ui:TextBlock Margin="2.5,0,0,5" Text="{i18n:I18N {x:Static loc:LangKeys.APIUrl}}" />
                                                     <ui:Flyout x:Name="OpenAIAPIUrlInfoFlyout">
                                                         <ui:TextBlock Width="300" TextWrapping="Wrap">
-                                                            <Run Text="Use Full Url (typically ending with" />
+                                                            <Run Text="{i18n:I18N {x:Static loc:LangKeys.FullUrlHint}}" />
                                                             <Run FontWeight="Bold" Text="`v1/chat/completions`" />
-                                                            <Run Text=") instead of Base Url (typically ending with just" />
+                                                            <Run Text="{i18n:I18N {x:Static loc:LangKeys.FullUrlHint2}}" />
                                                             <Run FontWeight="Bold" Text="`v1`" />
-                                                            <Run Text=")." />
+                                                            <Run Text="{i18n:I18N {x:Static loc:LangKeys.FullUrlHint3}}" />
                                                         </ui:TextBlock>
                                                     </ui:Flyout>
                                                     <Button
@@ -643,7 +645,7 @@
                                                 Grid.Column="1"
                                                 Margin="15,10,0,0"
                                                 Orientation="Vertical">
-                                                <ui:TextBlock Margin="2.5,0,0,5" Text="API Key" />
+                                                <ui:TextBlock Margin="2.5,0,0,5" Text="{i18n:I18N {x:Static loc:LangKeys.APIKey}}" />
                                                 <ui:TextBox
                                                     Width="200"
                                                     Height="30"
@@ -670,7 +672,7 @@
                                                     Margin="0,0,10,0"
                                                     VerticalAlignment="Center"
                                                     FontWeight="Bold"
-                                                    Text="Current Config: " />
+                                                    Text="{i18n:I18N {x:Static loc:LangKeys.CurrentConfig}}" />
                                                 <ui:Button
                                                     Margin="0,0,10,0"
                                                     Padding="8,4,8,4"
@@ -692,17 +694,17 @@
                                                 <ui:Button
                                                     Margin="0,0,10,0"
                                                     Click="NewButton_Click"
-                                                    Content="New"
+                                                    Content="{i18n:I18N {x:Static loc:LangKeys.New}}"
                                                     Tag="OpenRouter" />
                                                 <ui:Button
                                                     Margin="0,0,-10,0"
                                                     Click="DeleteButton_Click"
-                                                    Content="Delete"
+                                                    Content="{i18n:I18N {x:Static loc:LangKeys.Delete}}"
                                                     Tag="OpenRouter" />
                                                 <ui:Flyout x:Name="OpenRouterDeleteFlyout">
                                                     <TextBlock
                                                         Width="120"
-                                                        Text="You must keep at least one config."
+                                                        Text="{i18n:I18N {x:Static loc:LangKeys.YouMustKeepAtLeastOneConfig}}"
                                                         TextWrapping="Wrap" />
                                                 </ui:Flyout>
                                             </StackPanel>
@@ -723,7 +725,7 @@
                                                 Grid.Column="0"
                                                 Margin="15,0,0,0"
                                                 Orientation="Vertical">
-                                                <ui:TextBlock Margin="2.5,0,0,5" Text="Model Name" />
+                                                <ui:TextBlock Margin="2.5,0,0,5" Text="{i18n:I18N {x:Static loc:LangKeys.ModelName}}" />
                                                 <ui:TextBox
                                                     Width="130"
                                                     Height="30"
@@ -736,7 +738,7 @@
                                                 Grid.Column="0"
                                                 Margin="15,10,0,0"
                                                 Orientation="Vertical">
-                                                <ui:TextBlock Margin="2.5,0,0,5" Text="Temperature" />
+                                                <ui:TextBlock Margin="2.5,0,0,5" Text="{i18n:I18N {x:Static loc:LangKeys.Temperature}}" />
                                                 <ui:NumberBox
                                                     Width="130"
                                                     Height="30"
@@ -754,7 +756,7 @@
                                                 Grid.Column="1"
                                                 Margin="15,0,0,0"
                                                 Orientation="Vertical">
-                                                <ui:TextBlock Margin="2.5,0,0,5" Text="API Key" />
+                                                <ui:TextBlock Margin="2.5,0,0,5" Text="{i18n:I18N {x:Static loc:LangKeys.APIKey}}" />
                                                 <ui:TextBox
                                                     Width="200"
                                                     Height="30"
@@ -781,7 +783,7 @@
                                                     Margin="0,0,10,0"
                                                     VerticalAlignment="Center"
                                                     FontWeight="Bold"
-                                                    Text="Current Config: " />
+                                                    Text="{i18n:I18N {x:Static loc:LangKeys.CurrentConfig}}" />
                                                 <ui:Button
                                                     Margin="0,0,10,0"
                                                     Padding="8,4,8,4"
@@ -803,17 +805,17 @@
                                                 <ui:Button
                                                     Margin="0,0,10,0"
                                                     Click="NewButton_Click"
-                                                    Content="New"
+                                                    Content="{i18n:I18N {x:Static loc:LangKeys.New}}"
                                                     Tag="DeepL" />
                                                 <ui:Button
                                                     Margin="0,0,-10,0"
                                                     Click="DeleteButton_Click"
-                                                    Content="Delete"
+                                                    Content="{i18n:I18N {x:Static loc:LangKeys.Delete}}"
                                                     Tag="DeepL" />
                                                 <ui:Flyout x:Name="DeepLDeleteFlyout">
                                                     <TextBlock
                                                         Width="120"
-                                                        Text="You must keep at least one config."
+                                                        Text="{i18n:I18N {x:Static loc:LangKeys.YouMustKeepAtLeastOneConfig}}"
                                                         TextWrapping="Wrap" />
                                                 </ui:Flyout>
                                             </StackPanel>
@@ -832,7 +834,7 @@
                                                 Grid.Row="0"
                                                 Margin="15,0,0,0"
                                                 Orientation="Vertical">
-                                                <ui:TextBlock Margin="2.5,0,0,5" Text="API Url" />
+                                                <ui:TextBlock Margin="2.5,0,0,5" Text="{i18n:I18N {x:Static loc:LangKeys.APIUrl}}" />
                                                 <ui:TextBox
                                                     Width="200"
                                                     Height="30"
@@ -844,7 +846,7 @@
                                                 Grid.Row="1"
                                                 Margin="15,10,0,0"
                                                 Orientation="Vertical">
-                                                <ui:TextBlock Margin="2.5,0,0,5" Text="API Key" />
+                                                <ui:TextBlock Margin="2.5,0,0,5" Text="{i18n:I18N {x:Static loc:LangKeys.APIKey}}" />
                                                 <ui:TextBox
                                                     Width="200"
                                                     Height="30"
@@ -871,7 +873,7 @@
                                                     Margin="0,0,10,0"
                                                     VerticalAlignment="Center"
                                                     FontWeight="Bold"
-                                                    Text="Current Config: " />
+                                                    Text="{i18n:I18N {x:Static loc:LangKeys.CurrentConfig}}" />
                                                 <ui:Button
                                                     Margin="0,0,10,0"
                                                     Padding="8,4,8,4"
@@ -893,17 +895,17 @@
                                                 <ui:Button
                                                     Margin="0,0,10,0"
                                                     Click="NewButton_Click"
-                                                    Content="New"
+                                                    Content="{i18n:I18N {x:Static loc:LangKeys.New}}"
                                                     Tag="Youdao" />
                                                 <ui:Button
                                                     Margin="0,0,-10,0"
                                                     Click="DeleteButton_Click"
-                                                    Content="Delete"
+                                                    Content="{i18n:I18N {x:Static loc:LangKeys.Delete}}"
                                                     Tag="Youdao" />
                                                 <ui:Flyout x:Name="YoudaoDeleteFlyout">
                                                     <TextBlock
                                                         Width="120"
-                                                        Text="You must keep at least one config."
+                                                        Text="{i18n:I18N {x:Static loc:LangKeys.YouMustKeepAtLeastOneConfig}}"
                                                         TextWrapping="Wrap" />
                                                 </ui:Flyout>
                                             </StackPanel>
@@ -924,7 +926,7 @@
                                                 Grid.Column="0"
                                                 Margin="15,0,0,0"
                                                 Orientation="Vertical">
-                                                <ui:TextBlock Margin="2.5,0,0,5" Text="API Url" />
+                                                <ui:TextBlock Margin="2.5,0,0,5" Text="{i18n:I18N {x:Static loc:LangKeys.APIUrl}}" />
                                                 <ui:TextBox
                                                     Width="200"
                                                     Height="30"
@@ -937,7 +939,7 @@
                                                 Grid.Column="0"
                                                 Margin="15,10,0,0"
                                                 Orientation="Vertical">
-                                                <ui:TextBlock Margin="2.5,0,0,5" Text="APP Key" />
+                                                <ui:TextBlock Margin="2.5,0,0,5" Text="{i18n:I18N {x:Static loc:LangKeys.AppKey}}" />
                                                 <ui:TextBox
                                                     Width="200"
                                                     Height="30"
@@ -950,7 +952,7 @@
                                                 Grid.Column="1"
                                                 Margin="15,10,0,0"
                                                 Orientation="Vertical">
-                                                <ui:TextBlock Margin="2.5,0,0,5" Text="APP Secret" />
+                                                <ui:TextBlock Margin="2.5,0,0,5" Text="{i18n:I18N {x:Static loc:LangKeys.AppSecret}}" />
                                                 <ui:TextBox
                                                     Width="200"
                                                     Height="30"
@@ -978,7 +980,7 @@
                                                     Margin="0,0,10,0"
                                                     VerticalAlignment="Center"
                                                     FontWeight="Bold"
-                                                    Text="Current Config: " />
+                                                    Text="{i18n:I18N {x:Static loc:LangKeys.CurrentConfig}}" />
                                                 <ui:Button
                                                     Margin="0,0,10,0"
                                                     Padding="8,4,8,4"
@@ -1000,17 +1002,17 @@
                                                 <ui:Button
                                                     Margin="0,0,10,0"
                                                     Click="NewButton_Click"
-                                                    Content="New"
+                                                    Content="{i18n:I18N {x:Static loc:LangKeys.New}}"
                                                     Tag="MTranServer" />
                                                 <ui:Button
                                                     Margin="0,0,-10,0"
                                                     Click="DeleteButton_Click"
-                                                    Content="Delete"
+                                                    Content="{i18n:I18N {x:Static loc:LangKeys.Delete}}"
                                                     Tag="MTranServer" />
                                                 <ui:Flyout x:Name="MTranServerDeleteFlyout">
                                                     <TextBlock
                                                         Width="120"
-                                                        Text="You must keep at least one config."
+                                                        Text="{i18n:I18N {x:Static loc:LangKeys.YouMustKeepAtLeastOneConfig}}"
                                                         TextWrapping="Wrap" />
                                                 </ui:Flyout>
                                             </StackPanel>
@@ -1031,7 +1033,7 @@
                                                 Grid.Column="0"
                                                 Margin="15,10,0,0"
                                                 Orientation="Vertical">
-                                                <ui:TextBlock Margin="2.5,0,0,5" Text="Source Language" />
+                                                <ui:TextBlock Margin="2.5,0,0,5" Text="{i18n:I18N {x:Static loc:LangKeys.SourceLanguage}}" />
                                                 <ComboBox
                                                     Width="130"
                                                     Height="30"
@@ -1051,7 +1053,7 @@
                                                 Grid.Column="1"
                                                 Margin="15,10,0,0"
                                                 Orientation="Vertical">
-                                                <ui:TextBlock Margin="2.5,0,0,5" Text="API Url" />
+                                                <ui:TextBlock Margin="2.5,0,0,5" Text="{i18n:I18N {x:Static loc:LangKeys.APIUrl}}" />
                                                 <ui:TextBox
                                                     Width="200"
                                                     Height="30"
@@ -1064,7 +1066,7 @@
                                                 Grid.Column="1"
                                                 Margin="15,10,0,0"
                                                 Orientation="Vertical">
-                                                <ui:TextBlock Margin="2.5,0,0,5" Text="API Key" />
+                                                <ui:TextBlock Margin="2.5,0,0,5" Text="{i18n:I18N {x:Static loc:LangKeys.APIKey}}" />
                                                 <ui:TextBox
                                                     Width="200"
                                                     Height="30"
@@ -1091,7 +1093,7 @@
                                                     Margin="0,0,10,0"
                                                     VerticalAlignment="Center"
                                                     FontWeight="Bold"
-                                                    Text="Current Config: " />
+                                                    Text="{i18n:I18N {x:Static loc:LangKeys.CurrentConfig}}" />
                                                 <ui:Button
                                                     Margin="0,0,10,0"
                                                     Padding="8,4,8,4"
@@ -1113,17 +1115,17 @@
                                                 <ui:Button
                                                     Margin="0,0,10,0"
                                                     Click="NewButton_Click"
-                                                    Content="New"
+                                                    Content="{i18n:I18N {x:Static loc:LangKeys.New}}"
                                                     Tag="Baidu" />
                                                 <ui:Button
                                                     Margin="0,0,-10,0"
                                                     Click="DeleteButton_Click"
-                                                    Content="Delete"
+                                                    Content="{i18n:I18N {x:Static loc:LangKeys.Delete}}"
                                                     Tag="Baidu" />
                                                 <ui:Flyout x:Name="BaiduDeleteFlyout">
                                                     <TextBlock
                                                         Width="120"
-                                                        Text="You must keep at least one config."
+                                                        Text="{i18n:I18N {x:Static loc:LangKeys.YouMustKeepAtLeastOneConfig}}"
                                                         TextWrapping="Wrap" />
                                                 </ui:Flyout>
                                             </StackPanel>
@@ -1144,7 +1146,7 @@
                                                 Grid.Column="0"
                                                 Margin="15,0,0,0"
                                                 Orientation="Vertical">
-                                                <ui:TextBlock Margin="2.5,0,0,5" Text="API Url" />
+                                                <ui:TextBlock Margin="2.5,0,0,5" Text="{i18n:I18N {x:Static loc:LangKeys.APIUrl}}" />
                                                 <ui:TextBox
                                                     Width="200"
                                                     Height="30"
@@ -1157,7 +1159,7 @@
                                                 Grid.Column="0"
                                                 Margin="15,10,0,0"
                                                 Orientation="Vertical">
-                                                <ui:TextBlock Margin="2.5,0,0,5" Text="APP ID" />
+                                                <ui:TextBlock Margin="2.5,0,0,5" Text="{i18n:I18N {x:Static loc:LangKeys.AppId}}" />
                                                 <ui:TextBox
                                                     Width="200"
                                                     Height="30"
@@ -1170,7 +1172,7 @@
                                                 Grid.Column="1"
                                                 Margin="15,10,0,0"
                                                 Orientation="Vertical">
-                                                <ui:TextBlock Margin="2.5,0,0,5" Text="APP Secret" />
+                                                <ui:TextBlock Margin="2.5,0,0,5" Text="{i18n:I18N {x:Static loc:LangKeys.AppSecret}}" />
                                                 <ui:TextBox
                                                     Width="200"
                                                     Height="30"
@@ -1197,7 +1199,7 @@
                                                     Margin="0,0,10,0"
                                                     VerticalAlignment="Center"
                                                     FontWeight="Bold"
-                                                    Text="Current Config: " />
+                                                    Text="{i18n:I18N {x:Static loc:LangKeys.CurrentConfig}}" />
                                                 <ui:Button
                                                     Margin="0,0,10,0"
                                                     Padding="8,4,8,4"
@@ -1219,17 +1221,17 @@
                                                 <ui:Button
                                                     Margin="0,0,10,0"
                                                     Click="NewButton_Click"
-                                                    Content="New"
+                                                    Content="{i18n:I18N {x:Static loc:LangKeys.New}}"
                                                     Tag="LibreTranslate" />
                                                 <ui:Button
                                                     Margin="0,0,-10,0"
                                                     Click="DeleteButton_Click"
-                                                    Content="Delete"
+                                                    Content="{i18n:I18N {x:Static loc:LangKeys.Delete}}"
                                                     Tag="LibreTranslate" />
                                                 <ui:Flyout x:Name="LibreTranslateDeleteFlyout">
                                                     <TextBlock
                                                         Width="120"
-                                                        Text="You must keep at least one config."
+                                                        Text="{i18n:I18N {x:Static loc:LangKeys.YouMustKeepAtLeastOneConfig}}"
                                                         TextWrapping="Wrap" />
                                                 </ui:Flyout>
                                             </StackPanel>
@@ -1250,7 +1252,7 @@
                                                 Grid.Column="1"
                                                 Margin="15,10,0,0"
                                                 Orientation="Vertical">
-                                                <ui:TextBlock Margin="2.5,0,0,5" Text="API Url" />
+                                                <ui:TextBlock Margin="2.5,0,0,5" Text="{i18n:I18N {x:Static loc:LangKeys.APIUrl}}" />
                                                 <ui:TextBox
                                                     Width="200"
                                                     Height="30"
@@ -1263,7 +1265,7 @@
                                                 Grid.Column="1"
                                                 Margin="15,10,0,0"
                                                 Orientation="Vertical">
-                                                <ui:TextBlock Margin="2.5,0,0,5" Text="API Key" />
+                                                <ui:TextBlock Margin="2.5,0,0,5" Text="{i18n:I18N {x:Static loc:LangKeys.APIKey}}" />
                                                 <ui:TextBox
                                                     Width="200"
                                                     Height="30"

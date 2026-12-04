@@ -1,4 +1,5 @@
-﻿using System.Reflection;
+using System.Globalization;
+using System.Reflection;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Input;
@@ -7,18 +8,23 @@ using Wpf.Ui.Appearance;
 using LiveCaptionsTranslator.models;
 using LiveCaptionsTranslator.utils;
 using Wpf.Ui.Controls;
+using LiveCaptionsTranslator.Localization;
 
 namespace LiveCaptionsTranslator
 {
     public partial class SettingPage : Page
     {
         private static SettingWindow? SettingWindow;
+        private bool initializingUiLanguage = true;
+        private bool liveCaptionsButtonShowsHide;
 
         public SettingPage()
         {
             InitializeComponent();
             ApplicationThemeManager.ApplySystemTheme();
             DataContext = Translator.Setting;
+            UiLanguageBox.SelectedValue = Translator.Setting?.UiLanguage ?? string.Empty;
+            initializingUiLanguage = false;
 
             Loaded += (s, e) =>
             {
@@ -44,13 +50,30 @@ namespace LiveCaptionsTranslator
             if (isHide)
             {
                 LiveCaptionsHandler.RestoreLiveCaptions(Translator.Window);
-                ButtonText.Text = "Hide";
+                liveCaptionsButtonShowsHide = true;
+                ButtonText.Text = Strings.ButtonHide;
             }
             else
             {
                 LiveCaptionsHandler.HideLiveCaptions(Translator.Window);
-                ButtonText.Text = "Show";
+                liveCaptionsButtonShowsHide = false;
+                ButtonText.Text = Strings.Show;
             }
+        }
+
+        private void UiLanguageBox_SelectionChanged(object sender, SelectionChangedEventArgs e)
+        {
+            if (initializingUiLanguage || UiLanguageBox.SelectedValue is not string code ||
+                Translator.Setting is not Setting setting)
+                return;
+
+            var culture = string.IsNullOrEmpty(code)
+                ? CultureInfo.CurrentUICulture
+                : new CultureInfo(code);
+            I18NExtension.Culture = culture;
+            Strings.Culture = culture;
+            setting.UiLanguage = code;
+            ButtonText.Text = liveCaptionsButtonShowsHide ? Strings.ButtonHide : Strings.Show;
         }
 
         private void TranslateAPIBox_SelectionChanged(object sender, SelectionChangedEventArgs e)
@@ -158,7 +181,10 @@ namespace LiveCaptionsTranslator
         private void CheckForFirstUse()
         {
             if (Translator.FirstUseFlag)
-                ButtonText.Text = "Hide";
+            {
+                liveCaptionsButtonShowsHide = true;
+                ButtonText.Text = Strings.ButtonHide;
+            }
         }
 
         public void LoadAPISetting()

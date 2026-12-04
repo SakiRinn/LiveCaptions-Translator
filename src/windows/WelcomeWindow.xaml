@@ -4,9 +4,11 @@
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:local="clr-namespace:LiveCaptionsTranslator"
+    xmlns:loc="clr-namespace:LiveCaptionsTranslator.Localization"
+    xmlns:i18n="clr-namespace:System.Windows;assembly=Antelcat.I18N.WPF"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
-    Title="Getting Started"
+    Title="{i18n:I18N {x:Static loc:LangKeys.GettingStarted}}"
     Width="700"
     Height="490"
     ui:Design.Background="{DynamicResource ApplicationBackgroundBrush}"
@@ -29,9 +31,7 @@
             ShowMaximize="False"
             ShowMinimize="False">
             <ui:TitleBar.Header>
-                <ui:TextBlock Padding="15,0,0,0" VerticalAlignment="Center">
-                    Getting Started
-                </ui:TextBlock>
+                <ui:TextBlock Padding="15,0,0,0" VerticalAlignment="Center" Text="{i18n:I18N {x:Static loc:LangKeys.GettingStarted}}" />
             </ui:TitleBar.Header>
         </ui:TitleBar>
 
@@ -41,32 +41,32 @@
                 HorizontalAlignment="Left"
                 FontSize="24"
                 FontWeight="Bold"
-                Text="Welcome to LiveCaptions Translator!"
+                Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeToLiveCaptionsTranslator}}"
                 TextAlignment="Left" />
             <ui:TextBlock
                 Margin="20,10,20,10"
                 TextAlignment="Left"
                 TextWrapping="Wrap">
-                <Run Text="LiveCaptions Translator is based on Windows LiveCaptions." />
-                <Run Text="Before your first running, you need to configure it according to the following steps:&#x0A;" />
-                <Run Text="&#x0A;1. Open Windows LiveCaptions and follow the guide to download the necessary files for on-device speech recognition and language packs." />
-                <Run Text="&#x0A;2. Click the" />
-                <Run FontWeight="Bold" Text="⚙️ gear" />
-                <Run Text="icon in Windows LiveCaptions to open the settings menu, and select" />
-                <Run FontWeight="Bold" Text="&quot;Position &gt; Overlaid on screen&quot;" />
-                <Run Text=".&#x0A;3. Click the" />
-                <Run FontWeight="Bold" Text="&quot;Hide&quot;" />
-                <Run Text="button located in the setting page of LiveCaptions Translator to hide Windows LiveCaptions.&#x0A;" />
-                <Run Text="&#x0A;The program has automatically navigated to the setting page and opened Windows LiveCaptions." />
-                <Run Text="After completing the configuration, you can switch back to the main page and enjoy real-time audio translation.&#x0A;" />
-                <Run Text="&#x0A;For more details, visit our wiki: " />
+                <Run Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeIntro}}" />
+                <Run Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeSetup}}" />
+                <Run Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeStep1}}" />
+                <Run Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeStep2}}" />
+                <Run FontWeight="Bold" Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeGear}}" />
+                <Run Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeStep2Tail}}" />
+                <Run FontWeight="Bold" Text="{i18n:I18N {x:Static loc:LangKeys.WelcomePosition}}" />
+                <Run Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeStep3}}" />
+                <Run FontWeight="Bold" Text="{i18n:I18N {x:Static loc:LangKeys.Hide}}" />
+                <Run Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeStep3Tail}}" />
+                <Run Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeAutoNav}}" />
+                <Run Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeDone}}" />
+                <Run Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeWiki}}" />
                 <Hyperlink NavigateUri="https://github.com/SakiRinn/LiveCaptions-Translator/wiki" RequestNavigate="Hyperlink_RequestNavigate">
                     https://github.com/SakiRinn/LiveCaptions-Translator/wiki
                 </Hyperlink>
-                <Run FontWeight="Bold" Text="&#x0A;&#x0A;Tip:" />
-                <Run Text="To change the" />
-                <Run FontWeight="DemiBold" TextDecorations="Underline" Text="Source Language" />
-                <Run Text=", please [Show] LiveCaptions on the setting page and do it in Windows LiveCaptions." />
+                <Run FontWeight="Bold" Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeTip}}" />
+                <Run Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeTip2}}" />
+                <Run FontWeight="DemiBold" TextDecorations="Underline" Text="{i18n:I18N {x:Static loc:LangKeys.SourceLanguage}}" />
+                <Run Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeTip3}}" />
             </ui:TextBlock>
 
             <ui:Button
@@ -74,7 +74,7 @@
                 Padding="30,10,30,10"
                 HorizontalAlignment="Center"
                 Click="CloseButton_Click"
-                Content="I have fully understood and configured." />
+                Content="{i18n:I18N {x:Static loc:LangKeys.IHaveFullyUnderstoodAndConfigured}}" />
         </StackPanel>
     </Grid>
 </ui:FluentWindow>

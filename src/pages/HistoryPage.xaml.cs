@@ -8,6 +8,7 @@ using Wpf.Ui.Controls;
 using LiveCaptionsTranslator.models;
 using LiveCaptionsTranslator.utils;
 using TextBlock = System.Windows.Controls.TextBlock;
+using LiveCaptionsTranslator.Localization;
 
 namespace LiveCaptionsTranslator
 {
@@ -69,13 +70,13 @@ namespace LiveCaptionsTranslator
             {
                 Title = new TextBlock
                 {
-                    Text = "Do you want to delete all history?",
+                    Text = Strings.DeleteHistoryTitle,
                     FontSize = 18,
                     FontWeight = FontWeights.Regular
                 },
-                Content = "This operation cannot be undone!",
-                PrimaryButtonText = "Yes",
-                CloseButtonText = "No",
+                Content = Strings.DeleteHistoryBody,
+                PrimaryButtonText = Strings.Yes,
+                CloseButtonText = Strings.No,
                 DefaultButton = ContentDialogButton.Close,
                 DialogHost = dialogHostContainer,
                 Padding = new Thickness(8, 4, 8, 8),
@@ -127,11 +128,11 @@ namespace LiveCaptionsTranslator
                 try
                 {
                     await SQLiteHistoryLogger.ExportToCSV(saveFileDialog.FileName);
-                    SnackbarHost.Show("Saved Success.", $"File saved to: {saveFileDialog.FileName}", SnackbarType.Success);
+                    SnackbarHost.Show(Strings.ExportSaved, string.Format(Strings.ExportSavedBody, saveFileDialog.FileName), SnackbarType.Success);
                 }
                 catch (Exception ex)
                 {
-                    SnackbarHost.Show("Save Failed.", $"File saved faild:{ex.Message}", SnackbarType.Error);
+                    SnackbarHost.Show(Strings.ExportFailed, string.Format(Strings.ExportFailedBody, ex.Message), SnackbarType.Error);
                 }
             }
         }
