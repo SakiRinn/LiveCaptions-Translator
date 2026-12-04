@@ -5,9 +5,10 @@
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:local="clr-namespace:LiveCaptionsTranslator"
     xmlns:loc="clr-namespace:LiveCaptionsTranslator.Localization"
+    xmlns:i18n="clr-namespace:System.Windows;assembly=Antelcat.I18N.WPF"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
-    Title="{x:Static loc:Strings.GettingStarted}"
+    Title="{i18n:I18N {x:Static loc:LangKeys.GettingStarted}}"
     Width="700"
     Height="490"
     ui:Design.Background="{DynamicResource ApplicationBackgroundBrush}"
@@ -30,7 +31,7 @@
             ShowMaximize="False"
             ShowMinimize="False">
             <ui:TitleBar.Header>
-                <ui:TextBlock Padding="15,0,0,0" VerticalAlignment="Center" Text="{x:Static loc:Strings.GettingStarted}" />
+                <ui:TextBlock Padding="15,0,0,0" VerticalAlignment="Center" Text="{i18n:I18N {x:Static loc:LangKeys.GettingStarted}}" />
             </ui:TitleBar.Header>
         </ui:TitleBar>
 
@@ -40,32 +41,32 @@
                 HorizontalAlignment="Left"
                 FontSize="24"
                 FontWeight="Bold"
-                Text="{x:Static loc:Strings.WelcomeToLiveCaptionsTranslator}"
+                Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeToLiveCaptionsTranslator}}"
                 TextAlignment="Left" />
             <ui:TextBlock
                 Margin="20,10,20,10"
                 TextAlignment="Left"
                 TextWrapping="Wrap">
-                <Run Text="{x:Static loc:Strings.WelcomeIntro}" />
-                <Run Text="{x:Static loc:Strings.WelcomeSetup}" />
-                <Run Text="{x:Static loc:Strings.WelcomeStep1}" />
-                <Run Text="{x:Static loc:Strings.WelcomeStep2}" />
-                <Run FontWeight="Bold" Text="{x:Static loc:Strings.WelcomeGear}" />
-                <Run Text="{x:Static loc:Strings.WelcomeStep2Tail}" />
-                <Run FontWeight="Bold" Text="{x:Static loc:Strings.WelcomePosition}" />
-                <Run Text="{x:Static loc:Strings.WelcomeStep3}" />
-                <Run FontWeight="Bold" Text="{x:Static loc:Strings.Hide}" />
-                <Run Text="{x:Static loc:Strings.WelcomeStep3Tail}" />
-                <Run Text="{x:Static loc:Strings.WelcomeAutoNav}" />
-                <Run Text="{x:Static loc:Strings.WelcomeDone}" />
-                <Run Text="{x:Static loc:Strings.WelcomeWiki}" />
+                <Run Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeIntro}}" />
+                <Run Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeSetup}}" />
+                <Run Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeStep1}}" />
+                <Run Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeStep2}}" />
+                <Run FontWeight="Bold" Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeGear}}" />
+                <Run Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeStep2Tail}}" />
+                <Run FontWeight="Bold" Text="{i18n:I18N {x:Static loc:LangKeys.WelcomePosition}}" />
+                <Run Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeStep3}}" />
+                <Run FontWeight="Bold" Text="{i18n:I18N {x:Static loc:LangKeys.Hide}}" />
+                <Run Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeStep3Tail}}" />
+                <Run Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeAutoNav}}" />
+                <Run Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeDone}}" />
+                <Run Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeWiki}}" />
                 <Hyperlink NavigateUri="https://github.com/SakiRinn/LiveCaptions-Translator/wiki" RequestNavigate="Hyperlink_RequestNavigate">
                     https://github.com/SakiRinn/LiveCaptions-Translator/wiki
                 </Hyperlink>
-                <Run FontWeight="Bold" Text="{x:Static loc:Strings.WelcomeTip}" />
-                <Run Text="{x:Static loc:Strings.WelcomeTip2}" />
-                <Run FontWeight="DemiBold" TextDecorations="Underline" Text="{x:Static loc:Strings.SourceLanguage}" />
-                <Run Text="{x:Static loc:Strings.WelcomeTip3}" />
+                <Run FontWeight="Bold" Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeTip}}" />
+                <Run Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeTip2}}" />
+                <Run FontWeight="DemiBold" TextDecorations="Underline" Text="{i18n:I18N {x:Static loc:LangKeys.SourceLanguage}}" />
+                <Run Text="{i18n:I18N {x:Static loc:LangKeys.WelcomeTip3}}" />
             </ui:TextBlock>
 
             <ui:Button
@@ -73,7 +74,7 @@
                 Padding="30,10,30,10"
                 HorizontalAlignment="Center"
                 Click="CloseButton_Click"
-                Content="{x:Static loc:Strings.IHaveFullyUnderstoodAndConfigured}" />
+                Content="{i18n:I18N {x:Static loc:LangKeys.IHaveFullyUnderstoodAndConfigured}}" />
         </StackPanel>
     </Grid>
 </ui:FluentWindow>

@@ -462,4 +462,43 @@ Please visit GitHub to download the latest release.</value>
   <data name="IgnoreVersion" xml:space="preserve">
     <value>Ignore this version</value>
   </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>UI Language</value>
+  </data>
+  <data name="FollowSystem" xml:space="preserve">
+    <value>Follow system</value>
+  </data>
+  <data name="LanguageSimplifiedChinese" xml:space="preserve">
+    <value>简体中文</value>
+  </data>
+  <data name="LanguageTraditionalChinese" xml:space="preserve">
+    <value>繁體中文</value>
+  </data>
+  <data name="LanguageEnglish" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="Wiki" xml:space="preserve">
+    <value>Wiki:</value>
+  </data>
+  <data name="HistoryColumnApi" xml:space="preserve">
+    <value>API</value>
+  </data>
+  <data name="AppKey" xml:space="preserve">
+    <value>APP Key</value>
+  </data>
+  <data name="AppSecret" xml:space="preserve">
+    <value>APP Secret</value>
+  </data>
+  <data name="AppId" xml:space="preserve">
+    <value>APP ID</value>
+  </data>
+  <data name="SetApiUrlFirst" xml:space="preserve">
+    <value>Please set the API URL first.</value>
+  </data>
+  <data name="ModelsLoaded" xml:space="preserve">
+    <value>Loaded {0} model(s).</value>
+  </data>
+  <data name="NoModelsFound" xml:space="preserve">
+    <value>No models found or unable to connect. Check that the server is running.</value>
+  </data>
 </root>

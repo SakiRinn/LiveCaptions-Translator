@@ -462,4 +462,43 @@
   <data name="IgnoreVersion" xml:space="preserve">
     <value>忽略此版本</value>
   </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>界面语言</value>
+  </data>
+  <data name="FollowSystem" xml:space="preserve">
+    <value>跟随系统</value>
+  </data>
+  <data name="LanguageSimplifiedChinese" xml:space="preserve">
+    <value>简体中文</value>
+  </data>
+  <data name="LanguageTraditionalChinese" xml:space="preserve">
+    <value>繁體中文</value>
+  </data>
+  <data name="LanguageEnglish" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="Wiki" xml:space="preserve">
+    <value>维基：</value>
+  </data>
+  <data name="HistoryColumnApi" xml:space="preserve">
+    <value>接口</value>
+  </data>
+  <data name="AppKey" xml:space="preserve">
+    <value>应用 ID（APP Key）</value>
+  </data>
+  <data name="AppSecret" xml:space="preserve">
+    <value>应用密钥（APP Secret）</value>
+  </data>
+  <data name="AppId" xml:space="preserve">
+    <value>应用 ID（APP ID）</value>
+  </data>
+  <data name="SetApiUrlFirst" xml:space="preserve">
+    <value>请先设置 API 地址。</value>
+  </data>
+  <data name="ModelsLoaded" xml:space="preserve">
+    <value>已加载 {0} 个模型。</value>
+  </data>
+  <data name="NoModelsFound" xml:space="preserve">
+    <value>未找到模型或无法连接。请检查服务器是否正在运行。</value>
+  </data>
 </root>

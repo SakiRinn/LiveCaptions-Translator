@@ -1,5 +1,7 @@
-﻿using System.Windows;
+using System.Globalization;
+using System.Windows;
 
+using LiveCaptionsTranslator.Localization;
 using LiveCaptionsTranslator.utils;
 
 namespace LiveCaptionsTranslator
@@ -8,8 +10,15 @@ namespace LiveCaptionsTranslator
     {
         App()
         {
+            var setting = Translator.Setting;
+            var culture = string.IsNullOrEmpty(setting?.UiLanguage)
+                ? CultureInfo.CurrentUICulture
+                : new CultureInfo(setting.UiLanguage);
+            Strings.Culture = culture;
+            I18NExtension.Culture = culture;
+
             AppDomain.CurrentDomain.ProcessExit += OnProcessExit;
-            Translator.Setting?.Save();
+            setting?.Save();
 
             Task.Run(() => Translator.SyncLoop());
             Task.Run(() => Translator.TranslateLoop());
