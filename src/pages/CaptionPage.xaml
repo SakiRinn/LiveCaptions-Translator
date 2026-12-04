@@ -4,9 +4,10 @@
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:local="clr-namespace:LiveCaptionsTranslator"
+    xmlns:loc="clr-namespace:LiveCaptionsTranslator.Localization"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
-    Title="CaptionPage"
+    Title="{x:Static loc:Strings.CaptionPageTitle}"
     JournalEntry.KeepAlive="True"
     mc:Ignorable="d">
 
@@ -36,7 +37,7 @@
                 MouseLeftButtonDown="TextBlock_MouseLeftButtonDown"
                 Style="{StaticResource CaptionBlockStyle}"
                 Text="{Binding DisplayOriginalCaption, UpdateSourceTrigger=PropertyChanged}"
-                ToolTip="Click to Copy, Ctrl+Scroll to Resize Font" />
+                ToolTip="{x:Static loc:Strings.ClickToCopyCtrlScrollToResize}" />
         </ui:Card>
 
         <ui:Card
@@ -54,7 +55,7 @@
                 MouseLeftButtonDown="TextBlock_MouseLeftButtonDown"
                 Style="{StaticResource CaptionBlockStyle}"
                 Text="{Binding DisplayTranslatedCaption, UpdateSourceTrigger=PropertyChanged}"
-                ToolTip="Click to Copy, Ctrl+Scroll to Resize Font" />
+                ToolTip="{x:Static loc:Strings.ClickToCopyCtrlScrollToResize}" />
         </ui:Card>
 
         <ui:Card
@@ -95,7 +96,7 @@
                                         MouseLeftButtonDown="TextBlock_MouseLeftButtonDown"
                                         Style="{StaticResource CaptionBlockStyle}"
                                         Text="{Binding SourceText}"
-                                        ToolTip="Click To Copy" />
+                                        ToolTip="{x:Static loc:Strings.ClickToCopy}" />
                                 </ui:Card>
                                 <ui:Card
                                     Grid.Row="1"
@@ -110,7 +111,7 @@
                                         MouseLeftButtonDown="TextBlock_MouseLeftButtonDown"
                                         Style="{StaticResource CaptionBlockStyle}"
                                         Text="{Binding TranslatedText}"
-                                        ToolTip="Click To Copy" />
+                                        ToolTip="{x:Static loc:Strings.ClickToCopy}" />
                                 </ui:Card>
                             </Grid>
                         </Border>

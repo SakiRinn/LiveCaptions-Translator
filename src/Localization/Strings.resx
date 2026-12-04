@@ -1,0 +1,465 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CaptionPageTitle" xml:space="preserve">
+    <value>CaptionPage</value>
+  </data>
+  <data name="ClickToCopyCtrlScrollToResize" xml:space="preserve">
+    <value>Click to Copy, Ctrl+Scroll to Resize Font</value>
+  </data>
+  <data name="ClickToCopy" xml:space="preserve">
+    <value>Click To Copy</value>
+  </data>
+  <data name="HistoryPageTitle" xml:space="preserve">
+    <value>HistoryPage</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Previous </value>
+  </data>
+  <data name="NextPage" xml:space="preserve">
+    <value>Next Page</value>
+  </data>
+  <data name="PageSize20" xml:space="preserve">
+    <value>20/page</value>
+  </data>
+  <data name="PageSize30" xml:space="preserve">
+    <value>30/page</value>
+  </data>
+  <data name="PageSize50" xml:space="preserve">
+    <value>50/page</value>
+  </data>
+  <data name="PageSize100" xml:space="preserve">
+    <value>100/page</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>Export</value>
+  </data>
+  <data name="DeleteAll" xml:space="preserve">
+    <value>Delete All</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="Time" xml:space="preserve">
+    <value>Time</value>
+  </data>
+  <data name="HistoryColumnCaption" xml:space="preserve">
+    <value>Caption</value>
+  </data>
+  <data name="Translated" xml:space="preserve">
+    <value>Translated</value>
+  </data>
+  <data name="InfoPageTitle" xml:space="preserve">
+    <value>InfoPage</value>
+  </data>
+  <data name="WelcomeContribution" xml:space="preserve">
+    <value>We welcome any form of contribution! You can provide suggestions or report bugs via GitHub issues, or contribute code directly by submitting Pull Requests.</value>
+  </data>
+  <data name="IfThisProgramIsHelpfulToYou" xml:space="preserve">
+    <value>
+If this program is helpful to you, please consider giving us a star ✨!</value>
+  </data>
+  <data name="Repository" xml:space="preserve">
+    <value>Repository:</value>
+  </data>
+  <data name="Maintainer" xml:space="preserve">
+    <value>Maintainer:</value>
+  </data>
+  <data name="AuthorAnd" xml:space="preserve">
+    <value>(Author) and</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Version:</value>
+  </data>
+  <data name="SettingPageTitle" xml:space="preserve">
+    <value>SettingPage</value>
+  </data>
+  <data name="LiveCaptions24H2" xml:space="preserve">
+    <value>After Windows 11 version 24H2, you can only change the</value>
+  </data>
+  <data name="SourceLanguage" xml:space="preserve">
+    <value>Source Language</value>
+  </data>
+  <data name="LiveCaptions24H2Tail" xml:space="preserve">
+    <value>in LiveCaptions.</value>
+  </data>
+  <data name="Note" xml:space="preserve">
+    <value>
+
+Note:</value>
+  </data>
+  <data name="PleaseClick" xml:space="preserve">
+    <value>Please click</value>
+  </data>
+  <data name="Hide" xml:space="preserve">
+    <value>"Hide"</value>
+  </data>
+  <data name="ToHideLiveCaptionsInsteadOfClosingIt" xml:space="preserve">
+    <value>to hide LiveCaptions instead of closing it directly.</value>
+  </data>
+  <data name="Show" xml:space="preserve">
+    <value>Show</value>
+  </data>
+  <data name="APIInterval" xml:space="preserve">
+    <value>API Interval</value>
+  </data>
+  <data name="APIIntervalHint" xml:space="preserve">
+    <value>Determines the frequency of translate API calls. The smaller it is, the more frequent API calls.</value>
+  </data>
+  <data name="APIIntervalHint2" xml:space="preserve">
+    <value>
+The translate API is called once after the caption changes</value>
+  </data>
+  <data name="APIIntervalBracket" xml:space="preserve">
+    <value>[API Interval]</value>
+  </data>
+  <data name="APIIntervalHintTail" xml:space="preserve">
+    <value>times.</value>
+  </data>
+  <data name="TranslateAPI" xml:space="preserve">
+    <value>Translate API</value>
+  </data>
+  <data name="TranslateAPIHint" xml:space="preserve">
+    <value>Except for Google and Google2, all other APIs require configuring before they can be used.</value>
+  </data>
+  <data name="TargetLanguage" xml:space="preserve">
+    <value>Target Language</value>
+  </data>
+  <data name="TargetLangHint" xml:space="preserve">
+    <value>"There isn’t the target language I expect!"</value>
+  </data>
+  <data name="TargetLangHint2" xml:space="preserve">
+    <value>
+You can directly edit the content of this combobox to customize the language, and it is recommended to follow the</value>
+  </data>
+  <data name="TargetLangHint3" xml:space="preserve">
+    <value>BCP 47 language tag.</value>
+  </data>
+  <data name="TargetLangHint4" xml:space="preserve">
+    <value>Some of APIs (such as DeepL) needs another way to define target language, see their official docs for more details.</value>
+  </data>
+  <data name="TargetLangHint5" xml:space="preserve">
+    <value>
+No need to consider this for included target languages, since we've built in tag mappings. But if your expected language isn't in the list, keep this in mind.</value>
+  </data>
+  <data name="APISetting" xml:space="preserve">
+    <value>API Setting</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="ShowLatency" xml:space="preserve">
+    <value>Show Latency</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>On</value>
+  </data>
+  <data name="ContextsLabel" xml:space="preserve">
+    <value>Contexts</value>
+  </data>
+  <data name="ContextsHintLabel" xml:space="preserve">
+    <value>Contexts:</value>
+  </data>
+  <data name="ContextsHint2" xml:space="preserve">
+    <value>Determines the number of context sentences when</value>
+  </data>
+  <data name="ContextAware" xml:space="preserve">
+    <value>Context Aware</value>
+  </data>
+  <data name="ContextsHint3" xml:space="preserve">
+    <value>is enabled.</value>
+  </data>
+  <data name="OverlaySentences" xml:space="preserve">
+    <value>
+Overlay Sentences:</value>
+  </data>
+  <data name="OverlaySentencesHint2" xml:space="preserve">
+    <value>Determines the number of displayed cards when</value>
+  </data>
+  <data name="LogCards" xml:space="preserve">
+    <value>Log Cards</value>
+  </data>
+  <data name="OverlaySentencesHint3" xml:space="preserve">
+    <value>is enabled, as well as the max number of sentences displayed in the Overlay Window.</value>
+  </data>
+  <data name="OverlaySentencesHint4" xml:space="preserve">
+    <value>Contexts must be</value>
+  </data>
+  <data name="GreaterThanOrEqual" xml:space="preserve">
+    <value>greater than or equal</value>
+  </data>
+  <data name="OverlaySentencesHint5" xml:space="preserve">
+    <value>Display Sentences. If not met, the program will automatically adjust them.</value>
+  </data>
+  <data name="DisplaySentences" xml:space="preserve">
+    <value>Display Sentences</value>
+  </data>
+  <data name="TranslateInContext" xml:space="preserve">
+    <value>Translate in context.</value>
+  </data>
+  <data name="ContextAwareHint2" xml:space="preserve">
+    <value>
+It can improve translation accuracy, but will consume more tokens.</value>
+  </data>
+  <data name="LogCardsOfCaptions" xml:space="preserve">
+    <value>Log Cards of Captions</value>
+  </data>
+  <data name="PauseTranslationLogOnly" xml:space="preserve">
+    <value>Pause Translation (Log Only)</value>
+  </data>
+  <data name="OverlayWindow" xml:space="preserve">
+    <value>Overlay Window</value>
+  </data>
+  <data name="AlwaysOnTop" xml:space="preserve">
+    <value>Always on Top</value>
+  </data>
+  <data name="NavCaption" xml:space="preserve">
+    <value>Caption</value>
+  </data>
+  <data name="Setting" xml:space="preserve">
+    <value>Setting</value>
+  </data>
+  <data name="History" xml:space="preserve">
+    <value>History</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Info</value>
+  </data>
+  <data name="FontSizeIncrease" xml:space="preserve">
+    <value>Font Size Increase</value>
+  </data>
+  <data name="FontSizeDecrease" xml:space="preserve">
+    <value>Font Size Decrease</value>
+  </data>
+  <data name="FontStrokeIncrease" xml:space="preserve">
+    <value>Font Stroke Increase</value>
+  </data>
+  <data name="FontStrokeDecrease" xml:space="preserve">
+    <value>Font Stroke Decrease</value>
+  </data>
+  <data name="FontBold" xml:space="preserve">
+    <value>Font Bold</value>
+  </data>
+  <data name="FontColor" xml:space="preserve">
+    <value>Font Color</value>
+  </data>
+  <data name="BackgroundOpacityIncrease" xml:space="preserve">
+    <value>Background Opacity Increase</value>
+  </data>
+  <data name="BackgroundOpacityDecrease" xml:space="preserve">
+    <value>Background Opacity Decrease</value>
+  </data>
+  <data name="BackgroundColor" xml:space="preserve">
+    <value>Background Color</value>
+  </data>
+  <data name="ShowOnlySubtitlesOrTranslations" xml:space="preserve">
+    <value>Show only subtitles or translations</value>
+  </data>
+  <data name="SwitchTheOrderOfSubtitlesAndTranslations" xml:space="preserve">
+    <value>Switch the order of subtitles and translations</value>
+  </data>
+  <data name="ClickThrough" xml:space="preserve">
+    <value>Click Through</value>
+  </data>
+  <data name="Prompt" xml:space="preserve">
+    <value>Prompt</value>
+  </data>
+  <data name="Note1" xml:space="preserve">
+    <value>Note 1:</value>
+  </data>
+  <data name="PromptNote1Hint" xml:space="preserve">
+    <value>The {0} in the prompt indicates the target language, so make sure your prompt includes {0}.</value>
+  </data>
+  <data name="Note2" xml:space="preserve">
+    <value>
+Note 2:</value>
+  </data>
+  <data name="PromptNote2Hint" xml:space="preserve">
+    <value>The source text is enclosed with 🔤.</value>
+  </data>
+  <data name="CurrentConfig" xml:space="preserve">
+    <value>Current Config: </value>
+  </data>
+  <data name="New" xml:space="preserve">
+    <value>New</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="YouMustKeepAtLeastOneConfig" xml:space="preserve">
+    <value>You must keep at least one config.</value>
+  </data>
+  <data name="ModelName" xml:space="preserve">
+    <value>Model Name</value>
+  </data>
+  <data name="Temperature" xml:space="preserve">
+    <value>Temperature</value>
+  </data>
+  <data name="APIUrl" xml:space="preserve">
+    <value>API Url</value>
+  </data>
+  <data name="SuffixHint" xml:space="preserve">
+    <value>No need to explicitly add</value>
+  </data>
+  <data name="SuffixHint2" xml:space="preserve">
+    <value>suffix.</value>
+  </data>
+  <data name="LoadModels" xml:space="preserve">
+    <value>Load Models</value>
+  </data>
+  <data name="APIUrlBase" xml:space="preserve">
+    <value>API Url (Base)</value>
+  </data>
+  <data name="BaseUrlHint" xml:space="preserve">
+    <value>Base URL ending with</value>
+  </data>
+  <data name="BaseUrlHint2" xml:space="preserve">
+    <value>. Chat endpoint and models are appended automatically.</value>
+  </data>
+  <data name="FullUrlHint" xml:space="preserve">
+    <value>Use Full Url (typically ending with</value>
+  </data>
+  <data name="FullUrlHint2" xml:space="preserve">
+    <value>) instead of Base Url (typically ending with just</value>
+  </data>
+  <data name="FullUrlHint3" xml:space="preserve">
+    <value>).</value>
+  </data>
+  <data name="APIKey" xml:space="preserve">
+    <value>API Key</value>
+  </data>
+  <data name="GettingStarted" xml:space="preserve">
+    <value>Getting Started</value>
+  </data>
+  <data name="WelcomeToLiveCaptionsTranslator" xml:space="preserve">
+    <value>Welcome to LiveCaptions Translator!</value>
+  </data>
+  <data name="WelcomeIntro" xml:space="preserve">
+    <value>LiveCaptions Translator is based on Windows LiveCaptions.</value>
+  </data>
+  <data name="WelcomeSetup" xml:space="preserve">
+    <value>Before your first running, you need to configure it according to the following steps:
+</value>
+  </data>
+  <data name="WelcomeStep1" xml:space="preserve">
+    <value>
+1. Open Windows LiveCaptions and follow the guide to download the necessary files for on-device speech recognition and language packs.</value>
+  </data>
+  <data name="WelcomeStep2" xml:space="preserve">
+    <value>
+2. Click the</value>
+  </data>
+  <data name="WelcomeGear" xml:space="preserve">
+    <value>⚙️ gear</value>
+  </data>
+  <data name="WelcomeStep2Tail" xml:space="preserve">
+    <value>icon in Windows LiveCaptions to open the settings menu, and select</value>
+  </data>
+  <data name="WelcomePosition" xml:space="preserve">
+    <value>"Position &gt; Overlaid on screen"</value>
+  </data>
+  <data name="WelcomeStep3" xml:space="preserve">
+    <value>.
+3. Click the</value>
+  </data>
+  <data name="WelcomeStep3Tail" xml:space="preserve">
+    <value>button located in the setting page of LiveCaptions Translator to hide Windows LiveCaptions.
+</value>
+  </data>
+  <data name="WelcomeAutoNav" xml:space="preserve">
+    <value>
+The program has automatically navigated to the setting page and opened Windows LiveCaptions.</value>
+  </data>
+  <data name="WelcomeDone" xml:space="preserve">
+    <value>After completing the configuration, you can switch back to the main page and enjoy real-time audio translation.
+</value>
+  </data>
+  <data name="WelcomeWiki" xml:space="preserve">
+    <value>
+For more details, visit our wiki: </value>
+  </data>
+  <data name="WelcomeTip" xml:space="preserve">
+    <value>
+
+Tip:</value>
+  </data>
+  <data name="WelcomeTip2" xml:space="preserve">
+    <value>To change the</value>
+  </data>
+  <data name="WelcomeTip3" xml:space="preserve">
+    <value>, please [Show] LiveCaptions on the setting page and do it in Windows LiveCaptions.</value>
+  </data>
+  <data name="IHaveFullyUnderstoodAndConfigured" xml:space="preserve">
+    <value>I have fully understood and configured.</value>
+  </data>
+  <data name="ButtonHide" xml:space="preserve">
+    <value>Hide</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Copied.</value>
+  </data>
+  <data name="CopyFailed" xml:space="preserve">
+    <value>Copy Failed.</value>
+  </data>
+  <data name="DeleteHistoryTitle" xml:space="preserve">
+    <value>Do you want to delete all history?</value>
+  </data>
+  <data name="DeleteHistoryBody" xml:space="preserve">
+    <value>This operation cannot be undone!</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Yes</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="ExportSaved" xml:space="preserve">
+    <value>Saved Success.</value>
+  </data>
+  <data name="ExportSavedBody" xml:space="preserve">
+    <value>File saved to: {0}</value>
+  </data>
+  <data name="ExportFailed" xml:space="preserve">
+    <value>Save Failed.</value>
+  </data>
+  <data name="ExportFailedBody" xml:space="preserve">
+    <value>File saved faild:{0}</value>
+  </data>
+  <data name="UpdateCheckFailed" xml:space="preserve">
+    <value>[ERROR] Update Check Failed.</value>
+  </data>
+  <data name="OpenBrowserFailed" xml:space="preserve">
+    <value>[ERROR] Open Browser Failed.</value>
+  </data>
+  <data name="NewVersionTitle" xml:space="preserve">
+    <value>New Version Available</value>
+  </data>
+  <data name="NewVersionBody" xml:space="preserve">
+    <value>A new version has been detected: {0}
+Current version: {1}
+Please visit GitHub to download the latest release.</value>
+  </data>
+  <data name="UpdateNow" xml:space="preserve">
+    <value>Update</value>
+  </data>
+  <data name="IgnoreVersion" xml:space="preserve">
+    <value>Ignore this version</value>
+  </data>
+</root>

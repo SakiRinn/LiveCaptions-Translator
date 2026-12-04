@@ -7,6 +7,7 @@ using Wpf.Ui.Appearance;
 using LiveCaptionsTranslator.models;
 using LiveCaptionsTranslator.utils;
 using Wpf.Ui.Controls;
+using LiveCaptionsTranslator.Localization;
 
 namespace LiveCaptionsTranslator
 {
@@ -44,12 +45,12 @@ namespace LiveCaptionsTranslator
             if (isHide)
             {
                 LiveCaptionsHandler.RestoreLiveCaptions(Translator.Window);
-                ButtonText.Text = "Hide";
+                ButtonText.Text = Strings.Hide;
             }
             else
             {
                 LiveCaptionsHandler.HideLiveCaptions(Translator.Window);
-                ButtonText.Text = "Show";
+                ButtonText.Text = Strings.Show;
             }
         }
 
@@ -158,7 +159,7 @@ namespace LiveCaptionsTranslator
         private void CheckForFirstUse()
         {
             if (Translator.FirstUseFlag)
-                ButtonText.Text = "Hide";
+                ButtonText.Text = Strings.Hide;
         }
 
         public void LoadAPISetting()

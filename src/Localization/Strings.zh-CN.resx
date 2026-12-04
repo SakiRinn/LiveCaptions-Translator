@@ -1,0 +1,465 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CaptionPageTitle" xml:space="preserve">
+    <value>字幕</value>
+  </data>
+  <data name="ClickToCopyCtrlScrollToResize" xml:space="preserve">
+    <value>点击复制，Ctrl+滚轮调整字号</value>
+  </data>
+  <data name="ClickToCopy" xml:space="preserve">
+    <value>点击复制</value>
+  </data>
+  <data name="HistoryPageTitle" xml:space="preserve">
+    <value>历史</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>上一页</value>
+  </data>
+  <data name="NextPage" xml:space="preserve">
+    <value>下一页</value>
+  </data>
+  <data name="PageSize20" xml:space="preserve">
+    <value>20/页</value>
+  </data>
+  <data name="PageSize30" xml:space="preserve">
+    <value>30/页</value>
+  </data>
+  <data name="PageSize50" xml:space="preserve">
+    <value>50/页</value>
+  </data>
+  <data name="PageSize100" xml:space="preserve">
+    <value>100/页</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>搜索</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>导出</value>
+  </data>
+  <data name="DeleteAll" xml:space="preserve">
+    <value>全部删除</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>刷新</value>
+  </data>
+  <data name="Time" xml:space="preserve">
+    <value>时间</value>
+  </data>
+  <data name="HistoryColumnCaption" xml:space="preserve">
+    <value>原文</value>
+  </data>
+  <data name="Translated" xml:space="preserve">
+    <value>译文</value>
+  </data>
+  <data name="InfoPageTitle" xml:space="preserve">
+    <value>关于</value>
+  </data>
+  <data name="WelcomeContribution" xml:space="preserve">
+    <value>我们欢迎任何形式的贡献！你可以通过 GitHub issues 提建议或报告 bug，也可以直接提交 Pull Request 参与开发。</value>
+  </data>
+  <data name="IfThisProgramIsHelpfulToYou" xml:space="preserve">
+    <value>
+如果这个程序帮到了你，欢迎给我们点个 star ✨！</value>
+  </data>
+  <data name="Repository" xml:space="preserve">
+    <value>仓库：</value>
+  </data>
+  <data name="Maintainer" xml:space="preserve">
+    <value>维护者：</value>
+  </data>
+  <data name="AuthorAnd" xml:space="preserve">
+    <value>（作者）与</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>版本：</value>
+  </data>
+  <data name="SettingPageTitle" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="LiveCaptions24H2" xml:space="preserve">
+    <value>Windows 11 24H2 及更高版本中，你只能在 LiveCaptions 中修改</value>
+  </data>
+  <data name="SourceLanguage" xml:space="preserve">
+    <value>源语言</value>
+  </data>
+  <data name="LiveCaptions24H2Tail" xml:space="preserve">
+    <value>。</value>
+  </data>
+  <data name="Note" xml:space="preserve">
+    <value>
+
+注意：</value>
+  </data>
+  <data name="PleaseClick" xml:space="preserve">
+    <value>请点击</value>
+  </data>
+  <data name="Hide" xml:space="preserve">
+    <value>"隐藏"</value>
+  </data>
+  <data name="ToHideLiveCaptionsInsteadOfClosingIt" xml:space="preserve">
+    <value>按钮隐藏 LiveCaptions，而不是直接关闭它。</value>
+  </data>
+  <data name="Show" xml:space="preserve">
+    <value>显示</value>
+  </data>
+  <data name="APIInterval" xml:space="preserve">
+    <value>API 间隔</value>
+  </data>
+  <data name="APIIntervalHint" xml:space="preserve">
+    <value>决定调用翻译 API 的频率，数值越小，调用越频繁。</value>
+  </data>
+  <data name="APIIntervalHint2" xml:space="preserve">
+    <value>
+字幕每变化</value>
+  </data>
+  <data name="APIIntervalBracket" xml:space="preserve">
+    <value>[API 间隔]</value>
+  </data>
+  <data name="APIIntervalHintTail" xml:space="preserve">
+    <value>次，调用一次翻译 API。</value>
+  </data>
+  <data name="TranslateAPI" xml:space="preserve">
+    <value>翻译 API</value>
+  </data>
+  <data name="TranslateAPIHint" xml:space="preserve">
+    <value>除 Google 和 Google2 外，其他 API 都需要先配置才能使用。</value>
+  </data>
+  <data name="TargetLanguage" xml:space="preserve">
+    <value>目标语言</value>
+  </data>
+  <data name="TargetLangHint" xml:space="preserve">
+    <value>"没有我想要的目标语言！"</value>
+  </data>
+  <data name="TargetLangHint2" xml:space="preserve">
+    <value>
+可以直接编辑下拉框内容来自定义语言，建议使用</value>
+  </data>
+  <data name="TargetLangHint3" xml:space="preserve">
+    <value>BCP 47 语言标签。</value>
+  </data>
+  <data name="TargetLangHint4" xml:space="preserve">
+    <value>部分 API（如 DeepL）需要其他方式指定目标语言，详见其官方文档。</value>
+  </data>
+  <data name="TargetLangHint5" xml:space="preserve">
+    <value>
+列表内已有的语言无需考虑此问题——已内置标签映射；但如果你要的语言不在列表里，请留意上面说的格式。</value>
+  </data>
+  <data name="APISetting" xml:space="preserve">
+    <value>API 设置</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>打开</value>
+  </data>
+  <data name="ShowLatency" xml:space="preserve">
+    <value>显示延迟</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>关</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>开</value>
+  </data>
+  <data name="ContextsLabel" xml:space="preserve">
+    <value>上下文</value>
+  </data>
+  <data name="ContextsHintLabel" xml:space="preserve">
+    <value>上下文：</value>
+  </data>
+  <data name="ContextsHint2" xml:space="preserve">
+    <value>启用</value>
+  </data>
+  <data name="ContextAware" xml:space="preserve">
+    <value>上下文感知</value>
+  </data>
+  <data name="ContextsHint3" xml:space="preserve">
+    <value>后，决定使用的上下文句数。</value>
+  </data>
+  <data name="OverlaySentences" xml:space="preserve">
+    <value>
+叠加层句数：</value>
+  </data>
+  <data name="OverlaySentencesHint2" xml:space="preserve">
+    <value>启用</value>
+  </data>
+  <data name="LogCards" xml:space="preserve">
+    <value>记录卡片</value>
+  </data>
+  <data name="OverlaySentencesHint3" xml:space="preserve">
+    <value>后，决定显示的卡片数量，同时也是叠加窗口的最大显示句数。</value>
+  </data>
+  <data name="OverlaySentencesHint4" xml:space="preserve">
+    <value>上下文数量必须</value>
+  </data>
+  <data name="GreaterThanOrEqual" xml:space="preserve">
+    <value>大于或等于</value>
+  </data>
+  <data name="OverlaySentencesHint5" xml:space="preserve">
+    <value>显示句数。若不满足，程序会自动调整。</value>
+  </data>
+  <data name="DisplaySentences" xml:space="preserve">
+    <value>显示句数</value>
+  </data>
+  <data name="TranslateInContext" xml:space="preserve">
+    <value>结合上下文进行翻译。</value>
+  </data>
+  <data name="ContextAwareHint2" xml:space="preserve">
+    <value>
+可提升翻译准确度，但会消耗更多 token。</value>
+  </data>
+  <data name="LogCardsOfCaptions" xml:space="preserve">
+    <value>字幕记录卡片</value>
+  </data>
+  <data name="PauseTranslationLogOnly" xml:space="preserve">
+    <value>暂停翻译（仅记录）</value>
+  </data>
+  <data name="OverlayWindow" xml:space="preserve">
+    <value>悬浮字幕窗口</value>
+  </data>
+  <data name="AlwaysOnTop" xml:space="preserve">
+    <value>窗口置顶</value>
+  </data>
+  <data name="NavCaption" xml:space="preserve">
+    <value>字幕</value>
+  </data>
+  <data name="Setting" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="History" xml:space="preserve">
+    <value>历史</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>关于</value>
+  </data>
+  <data name="FontSizeIncrease" xml:space="preserve">
+    <value>增大字号</value>
+  </data>
+  <data name="FontSizeDecrease" xml:space="preserve">
+    <value>减小字号</value>
+  </data>
+  <data name="FontStrokeIncrease" xml:space="preserve">
+    <value>增大描边</value>
+  </data>
+  <data name="FontStrokeDecrease" xml:space="preserve">
+    <value>减小描边</value>
+  </data>
+  <data name="FontBold" xml:space="preserve">
+    <value>字体加粗</value>
+  </data>
+  <data name="FontColor" xml:space="preserve">
+    <value>字体颜色</value>
+  </data>
+  <data name="BackgroundOpacityIncrease" xml:space="preserve">
+    <value>提高背景不透明度</value>
+  </data>
+  <data name="BackgroundOpacityDecrease" xml:space="preserve">
+    <value>降低背景不透明度</value>
+  </data>
+  <data name="BackgroundColor" xml:space="preserve">
+    <value>背景颜色</value>
+  </data>
+  <data name="ShowOnlySubtitlesOrTranslations" xml:space="preserve">
+    <value>仅显示字幕或译文</value>
+  </data>
+  <data name="SwitchTheOrderOfSubtitlesAndTranslations" xml:space="preserve">
+    <value>切换字幕与译文的顺序</value>
+  </data>
+  <data name="ClickThrough" xml:space="preserve">
+    <value>鼠标穿透</value>
+  </data>
+  <data name="Prompt" xml:space="preserve">
+    <value>提示词</value>
+  </data>
+  <data name="Note1" xml:space="preserve">
+    <value>注意 1：</value>
+  </data>
+  <data name="PromptNote1Hint" xml:space="preserve">
+    <value>提示词中的 {0} 表示目标语言，请确保提示词中包含 {0}。</value>
+  </data>
+  <data name="Note2" xml:space="preserve">
+    <value>
+注意 2：</value>
+  </data>
+  <data name="PromptNote2Hint" xml:space="preserve">
+    <value>待翻译原文使用 🔤 包裹。</value>
+  </data>
+  <data name="CurrentConfig" xml:space="preserve">
+    <value>当前配置：</value>
+  </data>
+  <data name="New" xml:space="preserve">
+    <value>新建</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="YouMustKeepAtLeastOneConfig" xml:space="preserve">
+    <value>至少保留一个配置。</value>
+  </data>
+  <data name="ModelName" xml:space="preserve">
+    <value>模型名称</value>
+  </data>
+  <data name="Temperature" xml:space="preserve">
+    <value>温度</value>
+  </data>
+  <data name="APIUrl" xml:space="preserve">
+    <value>API 地址</value>
+  </data>
+  <data name="SuffixHint" xml:space="preserve">
+    <value>无需显式添加</value>
+  </data>
+  <data name="SuffixHint2" xml:space="preserve">
+    <value> 后缀。</value>
+  </data>
+  <data name="LoadModels" xml:space="preserve">
+    <value>加载模型</value>
+  </data>
+  <data name="APIUrlBase" xml:space="preserve">
+    <value>API 地址（Base）</value>
+  </data>
+  <data name="BaseUrlHint" xml:space="preserve">
+    <value>基础 URL 需以</value>
+  </data>
+  <data name="BaseUrlHint2" xml:space="preserve">
+    <value> 结尾，对话接口与模型会自动拼接。</value>
+  </data>
+  <data name="FullUrlHint" xml:space="preserve">
+    <value>请使用完整地址 Full Url（通常以</value>
+  </data>
+  <data name="FullUrlHint2" xml:space="preserve">
+    <value>）而不是基础地址 Base Url（通常只以</value>
+  </data>
+  <data name="FullUrlHint3" xml:space="preserve">
+    <value>）。</value>
+  </data>
+  <data name="APIKey" xml:space="preserve">
+    <value>API 密钥</value>
+  </data>
+  <data name="GettingStarted" xml:space="preserve">
+    <value>开始使用</value>
+  </data>
+  <data name="WelcomeToLiveCaptionsTranslator" xml:space="preserve">
+    <value>欢迎使用 LiveCaptions Translator！</value>
+  </data>
+  <data name="WelcomeIntro" xml:space="preserve">
+    <value>LiveCaptions Translator 基于 Windows 自带的 LiveCaptions（实时字幕）。</value>
+  </data>
+  <data name="WelcomeSetup" xml:space="preserve">
+    <value>首次运行前，请按以下步骤完成配置：
+</value>
+  </data>
+  <data name="WelcomeStep1" xml:space="preserve">
+    <value>
+1. 打开 Windows LiveCaptions，按引导下载本地语音识别所需的文件和语言包。</value>
+  </data>
+  <data name="WelcomeStep2" xml:space="preserve">
+    <value>
+2. 点击 Windows LiveCaptions 里的</value>
+  </data>
+  <data name="WelcomeGear" xml:space="preserve">
+    <value>⚙️ 齿轮</value>
+  </data>
+  <data name="WelcomeStep2Tail" xml:space="preserve">
+    <value>图标打开设置菜单，然后选择</value>
+  </data>
+  <data name="WelcomePosition" xml:space="preserve">
+    <value>"位置 &gt; 覆盖在屏幕上"</value>
+  </data>
+  <data name="WelcomeStep3" xml:space="preserve">
+    <value>。
+3. 点击</value>
+  </data>
+  <data name="WelcomeStep3Tail" xml:space="preserve">
+    <value>按钮（在 LiveCaptions Translator 的设置页中），将 Windows LiveCaptions 隐藏。
+</value>
+  </data>
+  <data name="WelcomeAutoNav" xml:space="preserve">
+    <value>
+程序已自动跳转到设置页，并打开了 Windows LiveCaptions。</value>
+  </data>
+  <data name="WelcomeDone" xml:space="preserve">
+    <value>配置完成后，切回主页面即可开始实时语音翻译。
+</value>
+  </data>
+  <data name="WelcomeWiki" xml:space="preserve">
+    <value>
+了解更多请访问我们的 wiki：</value>
+  </data>
+  <data name="WelcomeTip" xml:space="preserve">
+    <value>
+
+提示：</value>
+  </data>
+  <data name="WelcomeTip2" xml:space="preserve">
+    <value>若要修改</value>
+  </data>
+  <data name="WelcomeTip3" xml:space="preserve">
+    <value>，请先在设置页点击 [显示] 展开 LiveCaptions，再在 Windows LiveCaptions 中操作。</value>
+  </data>
+  <data name="IHaveFullyUnderstoodAndConfigured" xml:space="preserve">
+    <value>我已充分了解并完成配置。</value>
+  </data>
+  <data name="ButtonHide" xml:space="preserve">
+    <value>隐藏</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>已复制。</value>
+  </data>
+  <data name="CopyFailed" xml:space="preserve">
+    <value>复制失败。</value>
+  </data>
+  <data name="DeleteHistoryTitle" xml:space="preserve">
+    <value>确定要删除全部历史记录吗？</value>
+  </data>
+  <data name="DeleteHistoryBody" xml:space="preserve">
+    <value>此操作无法撤销！</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>是</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>否</value>
+  </data>
+  <data name="ExportSaved" xml:space="preserve">
+    <value>导出成功。</value>
+  </data>
+  <data name="ExportSavedBody" xml:space="preserve">
+    <value>文件已保存到：{0}</value>
+  </data>
+  <data name="ExportFailed" xml:space="preserve">
+    <value>导出失败。</value>
+  </data>
+  <data name="ExportFailedBody" xml:space="preserve">
+    <value>保存文件失败：{0}</value>
+  </data>
+  <data name="UpdateCheckFailed" xml:space="preserve">
+    <value>检查更新失败。</value>
+  </data>
+  <data name="OpenBrowserFailed" xml:space="preserve">
+    <value>打开浏览器失败。</value>
+  </data>
+  <data name="NewVersionTitle" xml:space="preserve">
+    <value>发现新版本</value>
+  </data>
+  <data name="NewVersionBody" xml:space="preserve">
+    <value>检测到新版本：{0}
+当前版本：{1}
+请访问 GitHub 下载最新版本。</value>
+  </data>
+  <data name="UpdateNow" xml:space="preserve">
+    <value>去更新</value>
+  </data>
+  <data name="IgnoreVersion" xml:space="preserve">
+    <value>忽略此版本</value>
+  </data>
+</root>

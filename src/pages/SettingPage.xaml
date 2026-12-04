@@ -4,9 +4,10 @@
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:local="clr-namespace:LiveCaptionsTranslator"
+    xmlns:loc="clr-namespace:LiveCaptionsTranslator.Localization"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
-    Title="SettingPage"
+    Title="{x:Static loc:Strings.SettingPageTitle}"
     JournalEntry.KeepAlive="False"
     mc:Ignorable="d">
 
@@ -25,13 +26,13 @@
                     <TextBlock Margin="2.5,0,0,5" Text="LiveCaptions" />
                     <ui:Flyout x:Name="LiveCaptionsInfoFlyout">
                         <TextBlock Width="300" TextWrapping="Wrap">
-                            <Run Text="After Windows 11 version 24H2, you can only change the" />
-                            <Run FontWeight="DemiBold" TextDecorations="Underline" Text="Source Language" />
-                            <Run Text="in LiveCaptions." />
-                            <Run FontWeight="Bold" Text="&#x0A;&#x0A;Note:" />
-                            <Run Text="Please click" />
-                            <Run FontWeight="Bold" Text="&quot;Hide&quot;" />
-                            <Run Text="to hide LiveCaptions instead of closing it directly." />
+                            <Run Text="{x:Static loc:Strings.LiveCaptions24H2}" />
+                            <Run FontWeight="DemiBold" TextDecorations="Underline" Text="{x:Static loc:Strings.SourceLanguage}" />
+                            <Run Text="{x:Static loc:Strings.LiveCaptions24H2Tail}" />
+                            <Run FontWeight="Bold" Text="{x:Static loc:Strings.Note}" />
+                            <Run Text="{x:Static loc:Strings.PleaseClick}" />
+                            <Run FontWeight="Bold" Text="{x:Static loc:Strings.Hide}" />
+                            <Run Text="{x:Static loc:Strings.ToHideLiveCaptionsInsteadOfClosingIt}" />
                         </TextBlock>
                     </ui:Flyout>
                     <Button
@@ -53,19 +54,19 @@
                     Height="30"
                     Padding="11,4,11,4"
                     Click="LiveCaptionsButton_click">
-                    <TextBlock x:Name="ButtonText" Text="Show" />
+                    <TextBlock x:Name="ButtonText" Text="{x:Static loc:Strings.Show}" />
                 </ui:Button>
             </StackPanel>
 
             <StackPanel Margin="15,10,0,0" Orientation="Vertical">
                 <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
-                    <TextBlock Margin="2.5,0,0,5" Text="API Interval" />
+                    <TextBlock Margin="2.5,0,0,5" Text="{x:Static loc:Strings.APIInterval}" />
                     <ui:Flyout x:Name="FrequencyInfoFlyout">
                         <TextBlock Width="300" TextWrapping="Wrap">
-                            <Run Text="Determines the frequency of translate API calls. The smaller it is, the more frequent API calls." />
-                            <Run Text="&#x0A;The translate API is called once after the caption changes" />
-                            <Run FontWeight="SemiBold" Text="[API Interval]" />
-                            <Run Text="times." />
+                            <Run Text="{x:Static loc:Strings.APIIntervalHint}" />
+                            <Run Text="{x:Static loc:Strings.APIIntervalHint2}" />
+                            <Run FontWeight="SemiBold" Text="{x:Static loc:Strings.APIIntervalBracket}" />
+                            <Run Text="{x:Static loc:Strings.APIIntervalHintTail}" />
                         </TextBlock>
                     </ui:Flyout>
                     <Button
@@ -96,11 +97,11 @@
         <StackPanel Grid.Column="1" Orientation="Vertical">
             <StackPanel Margin="15,0,0,0" Orientation="Vertical">
                 <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
-                    <TextBlock Margin="2.5,0,0,5" Text="Translate API" />
+                    <TextBlock Margin="2.5,0,0,5" Text="{x:Static loc:Strings.TranslateAPI}" />
                     <ui:Flyout x:Name="TranslateAPIInfoFlyout">
                         <TextBlock
                             Width="300"
-                            Text="Except for Google and Google2, all other APIs require configuring before they can be used."
+                            Text="{x:Static loc:Strings.TranslateAPIHint}"
                             TextWrapping="Wrap" />
                     </ui:Flyout>
                     <Button
@@ -131,15 +132,15 @@
                     <TextBlock
                         Margin="2.5,0,0,5"
                         VerticalAlignment="Center"
-                        Text="Target Language" />
+                        Text="{x:Static loc:Strings.TargetLanguage}" />
                     <ui:Flyout x:Name="TargetLangInfoFlyout">
                         <TextBlock Width="350" TextWrapping="Wrap">
-                            <Run FontWeight="DemiBold" TextDecorations="Underline" Text="&quot;There isn’t the target language I expect!&quot;" />
-                            <Run Text="&#x0A;You can directly edit the content of this combobox to customize the language, and it is recommended to follow the" />
-                            <Run FontWeight="Bold" Text="BCP 47 language tag." />
-                            <Run FontWeight="Bold" Text="&#x0A;&#x0A;Note:" />
-                            <Run Text="Some of APIs (such as DeepL) needs another way to define target language, see their official docs for more details." />
-                            <Run Text="&#x0A;No need to consider this for included target languages, since we've built in tag mappings. But if your expected language isn't in the list, keep this in mind." />
+                            <Run FontWeight="DemiBold" TextDecorations="Underline" Text="{x:Static loc:Strings.TargetLangHint}" />
+                            <Run Text="{x:Static loc:Strings.TargetLangHint2}" />
+                            <Run FontWeight="Bold" Text="{x:Static loc:Strings.TargetLangHint3}" />
+                            <Run FontWeight="Bold" Text="{x:Static loc:Strings.Note}" />
+                            <Run Text="{x:Static loc:Strings.TargetLangHint4}" />
+                            <Run Text="{x:Static loc:Strings.TargetLangHint5}" />
                         </TextBlock>
                     </ui:Flyout>
                     <Button
@@ -170,7 +171,7 @@
         <StackPanel Grid.Column="2" Orientation="Vertical">
             <StackPanel Margin="15,0,0,0" Orientation="Vertical">
                 <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
-                    <TextBlock Margin="2.5,0,0,5" Text="API Setting" />
+                    <TextBlock Margin="2.5,0,0,5" Text="{x:Static loc:Strings.APISetting}" />
                 </StackPanel>
                 <ui:Button
                     x:Name="APISettingButton"
@@ -178,39 +179,39 @@
                     Height="30"
                     Padding="11,4,11,4"
                     Click="APISettingButton_click">
-                    <TextBlock Text="Open" />
+                    <TextBlock Text="{x:Static loc:Strings.Open}" />
                 </ui:Button>
             </StackPanel>
             <StackPanel Margin="15,10,0,0" Orientation="Vertical">
-                <TextBlock Margin="2.5,0,0,5" Text="Show Latency" />
+                <TextBlock Margin="2.5,0,0,5" Text="{x:Static loc:Strings.ShowLatency}" />
                 <ui:ToggleSwitch
                     Width="100"
                     Height="30"
                     Padding="10,4,10,7"
                     IsChecked="{Binding MainWindow.LatencyShow, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
-                    OffContent="Off"
-                    OnContent="On" />
+                    OffContent="{x:Static loc:Strings.Off}"
+                    OnContent="{x:Static loc:Strings.On}" />
             </StackPanel>
         </StackPanel>
 
         <StackPanel Grid.Column="3" Orientation="Vertical">
             <StackPanel Margin="15,0,0,0" Orientation="Vertical">
                 <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
-                    <TextBlock Margin="2.5,0,0,5" Text="Contexts" />
+                    <TextBlock Margin="2.5,0,0,5" Text="{x:Static loc:Strings.ContextsLabel}" />
                     <ui:Flyout x:Name="CaptionLogMaxInfoFlyout">
                         <TextBlock Width="300" TextWrapping="Wrap">
-                            <Run FontWeight="Bold" Text="Contexts:" />
-                            <Run Text="Determines the number of context sentences when" />
-                            <Run FontWeight="Bold" Text="Context Aware" />
-                            <Run Text="is enabled." />
-                            <Run FontWeight="Bold" Text="&#x0A;Overlay Sentences:" />
-                            <Run Text="Determines the number of displayed cards when" />
-                            <Run FontWeight="Bold" Text="Log Cards" />
-                            <Run Text="is enabled, as well as the max number of sentences displayed in the Overlay Window." />
-                            <Run FontWeight="Bold" Text="&#x0A;&#x0A;Note:" />
-                            <Run Text="Contexts must be" />
-                            <Run FontWeight="Bold" Text="greater than or equal" />
-                            <Run Text="Display Sentences. If not met, the program will automatically adjust them." />
+                            <Run FontWeight="Bold" Text="{x:Static loc:Strings.ContextsHintLabel}" />
+                            <Run Text="{x:Static loc:Strings.ContextsHint2}" />
+                            <Run FontWeight="Bold" Text="{x:Static loc:Strings.ContextAware}" />
+                            <Run Text="{x:Static loc:Strings.ContextsHint3}" />
+                            <Run FontWeight="Bold" Text="{x:Static loc:Strings.OverlaySentences}" />
+                            <Run Text="{x:Static loc:Strings.OverlaySentencesHint2}" />
+                            <Run FontWeight="Bold" Text="{x:Static loc:Strings.LogCards}" />
+                            <Run Text="{x:Static loc:Strings.OverlaySentencesHint3}" />
+                            <Run FontWeight="Bold" Text="{x:Static loc:Strings.Note}" />
+                            <Run Text="{x:Static loc:Strings.OverlaySentencesHint4}" />
+                            <Run FontWeight="Bold" Text="{x:Static loc:Strings.GreaterThanOrEqual}" />
+                            <Run Text="{x:Static loc:Strings.OverlaySentencesHint5}" />
                         </TextBlock>
                     </ui:Flyout>
                     <Button
@@ -243,7 +244,7 @@
             </StackPanel>
 
             <StackPanel Margin="15,10,0,0" Orientation="Vertical">
-                <TextBlock Margin="2.5,0,0,5" Text="Display Sentences" />
+                <TextBlock Margin="2.5,0,0,5" Text="{x:Static loc:Strings.DisplaySentences}" />
                 <ui:NumberBox
                     Width="135"
                     Height="30"
@@ -263,15 +264,15 @@
 
         <StackPanel Grid.Column="4" Orientation="Vertical">
             <StackPanel Margin="15,0,0,0" Orientation="Vertical">
-                <TextBlock Margin="2.5,0,0,5" Text="Context Aware" />
+                <TextBlock Margin="2.5,0,0,5" Text="{x:Static loc:Strings.ContextAware}" />
                 <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
                     <ui:ToggleSwitch
                         Width="90"
                         Height="30"
                         Padding="10,4,10,7"
                         IsChecked="{Binding ContextAware, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
-                        OffContent="Off"
-                        OnContent="On" />
+                        OffContent="{x:Static loc:Strings.Off}"
+                        OnContent="{x:Static loc:Strings.On}" />
                     <Button
                         x:Name="ContextAwareInfo"
                         Width="15"
@@ -286,8 +287,8 @@
                     </Button>
                     <ui:Flyout x:Name="ContextAwareInfoFlyout">
                         <TextBlock Width="300" TextWrapping="Wrap">
-                            <Run Text="Translate in context." />
-                            <Run Text="&#x0A;It can improve translation accuracy, but will consume more tokens." />
+                            <Run Text="{x:Static loc:Strings.TranslateInContext}" />
+                            <Run Text="{x:Static loc:Strings.ContextAwareHint2}" />
                         </TextBlock>
                     </ui:Flyout>
                 </StackPanel>
