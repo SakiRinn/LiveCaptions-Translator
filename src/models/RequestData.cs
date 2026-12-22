@@ -37,6 +37,20 @@ namespace LiveCaptionsTranslator.models
         public Thinking thinking { get; set; } = new();
     }
 
+    public class NonThinkingLLMRequestData : IntegratedLLMRequestData
+    {
+        // Models with an on/off thinking switch (e.g. Qwen3.5 in LM Studio) do not know the effort "low".
+        // LM Studio then returns 200 with thinking turned ON, so no fallback is triggered. "none" turns it off.
+        // Platforms that reject "none" return 400/422 and fall back to IntegratedLLMRequestData.
+
+        public NonThinkingLLMRequestData(string model, List<BaseLLMConfig.Message> messages, double temperature)
+            : base(model, messages, temperature)
+        {
+            reasoning_effort = "none";
+            reasoning.effort = "none";
+        }
+    }
+
     public class OllamaRequestData(string model, List<BaseLLMConfig.Message> messages, double temperature)
         : BaseLLMRequestData(model, messages, temperature)
     {
