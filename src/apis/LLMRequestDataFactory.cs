@@ -8,6 +8,7 @@ namespace LiveCaptionsTranslator.apis
     {
         private static readonly OrderedDictionary typeSequence = new()
         {
+            ["nonThinking"] = typeof(NonThinkingLLMRequestData),
             ["integrated"] = typeof(IntegratedLLMRequestData),
             ["Aliyun"] = typeof(AliyunRequestData),
             ["Anthropic"] = typeof(AnthropicRequestData),
